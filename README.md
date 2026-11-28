@@ -1,4 +1,6 @@
 # FixMate — Smart Device & Home Appliance Repair
+<img width="1653" height="974" alt="image" src="https://github.com/user-attachments/assets/f0a7c8bc-86c8-4fe5-88f9-b18757831d35" />
+
 
 FixMate connects people who need something fixed with verified repair technicians. A customer books a repair, follows the job step by step (Requested → Accepted → In Progress → Completed) and pays with Stripe **only after the work is done**. Technicians publish services that an admin approves, and the admin manages users, services, bookings and payments.
 
